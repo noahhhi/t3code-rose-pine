@@ -1,40 +1,44 @@
 <p align="center">
     <img src="https://github.com/rose-pine/rose-pine-theme/raw/main/assets/icon.png" width="80" />
-    <h2 align="center">Rosé Pine for App</h2>
+    <h2 align="center">Rosé Pine for T3 Code</h2>
 </p>
 
-<p align="center">All natural pine, faux fur and a bit of soho vibes for the classy minimalist</p>
+<p align="center">All natural pine, faux fur and a bit of soho vibes for <a href="https://github.com/pingdotgg/t3code">T3 Code</a></p>
+
+## Variants
+
+- `dist/rose-pine.json` — **Rosé Pine** (dark, `#191724`)
+- `dist/rose-pine-moon.json` — **Rosé Pine Moon** (dark, `#232136`)
+- `dist/rose-pine-dawn.json` — **Rosé Pine Dawn** (light, `#faf4ed`, calibrated high-contrast ink & Pine accent)
+- `dist/rose-pine-adaptive.json` — **Adaptive** (automatically switches between **Rosé Pine Dawn** in light mode and **Rosé Pine Moon** in dark mode)
 
 ## Usage
 
-1. Open App
-2. Under settings, import `rose-pine.theme`
-3. Select `Rosé Pine` from the themes dropdown
+Publish and activate the adaptive Dawn/Moon theme on any T3 Code host (macOS, Linux, Windows):
 
-## Gallery
+```sh
+t3 theme set --id rose-pine dist/rose-pine-adaptive.json
+```
 
-### Rosé Pine
+Or install individual variants:
 
-<img width="256" alt="Rosé Pine with App" src="https://github.com/user-attachments/assets/3d9df6a3-0ee3-43f2-b934-83cf8f2806c2" />
-
-### Rosé Pine Moon
-
-<img width="256" alt="Rosé Pine Moon with App" src="https://github.com/user-attachments/assets/0acf279b-492c-4d75-acba-9de1d6cc8fcb" />
-
-### Rosé Pine Dawn
-
-<img width="256" alt="Rosé Pine Dawn with App" src="https://github.com/user-attachments/assets/fb1b1d16-55e8-45db-b388-7c25250b8022" />
+```sh
+t3 theme set --id rose-pine-dawn dist/rose-pine-dawn.json
+t3 theme set --id rose-pine-moon dist/rose-pine-moon.json
+t3 theme set --id rose-pine-main dist/rose-pine.json
+```
 
 ## Thanks to
 
-- [You, it's you!](https://github.com/<username>)
+- [noahhhi](https://github.com/noahhhi)
+- [Rosé Pine](https://rosepinetheme.com)
 
 ## Contributing
 
 <!-- BLOOM_BUILD_START -->
-This theme was built using [bloom](https://github.com/rose-pine/rose-pine-bloom):
+This theme follows the [Rosé Pine template](https://github.com/rose-pine/rose-pine-template) and [bloom](https://github.com/rose-pine/rose-pine-bloom) conventions:
 
 ```sh
-bloom build template.yaml --output dist --prefix $ --format hex
+bloom build template.json --output dist --prefix $ --format hex
 ```
 <!-- BLOOM_BUILD_END -->
